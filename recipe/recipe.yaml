@@ -8,11 +8,6 @@ package:
 source:
   url: https://github.com/manugarg/pacparser/archive/refs/tags/v${{ version }}.tar.gz
   sha256: 15cf308ddab9e9c19c59db355189dbfa008eac636ac651b0f9ff673b2edcadc5
-  patches:
-    # The statically linked QuickJS needs pthreads, which glibc < 2.34
-    # does not provide as part of libc
-    # https://github.com/manugarg/pacparser/pull/250
-    - patches/250.patch
 
 build:
   number: 0
